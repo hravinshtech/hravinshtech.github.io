@@ -19,6 +19,13 @@
 <body><main>
 <header><span class="logo">🧊</span><h1>Magic Block Puzzle Adventure — by Hravinsh</h1></header>
 <nav><a href="index.html">About</a><a href="privacy-policy.html">Privacy Policy</a></nav>
+<section><h2>Latest version</h2><p id="latest-version">Android version: checking…</p></section>
+<script>
+fetch('version.json?t=' + Date.now(), { cache: 'no-store' })
+  .then((r) => r.json())
+  .then((v) => { document.getElementById('latest-version').textContent = 'Android version: ' + (v.android && v.android.latestVersionCode || 'not available'); })
+  .catch(() => { document.getElementById('latest-version').textContent = 'Android version: see Google Play'; });
+</script>
 <section><h2>Magic Block Puzzle Adventure</h2><p>Magic Block Puzzle Adventure is a block-puzzle game by Hravinsh, made just for fun and for players of all ages. Drag pieces onto the board, clear rows and columns, and collect fruits, animals, birds, flowers, sea creatures, vehicles, ships, planes, music instruments, bugs, gadgets, funny faces, weather, toys, treasure, planets and more across 500 levels in 25 worlds, chase a high score in Classic mode, or rebuild 50 real photos of nature, animals and space in Picture Puzzle.</p><p>Classic mode and the first 10 levels work offline; new levels after that need an internet connection. There are no accounts, no sign-in and no servers. The game is free; the ads you see are how we, the developer, earn money to keep making it.</p></section>
 <section><h2>Copyright</h2><p>© 2026 Hravinsh. All rights reserved. The Magic Block Puzzle Adventure name, game design, levels, source code, graphics and sound effects are original works owned by Hravinsh. Copying, redistributing or reselling the game or its parts without written permission is not allowed.</p></section>
 <section><h2>Credits</h2><p>Lilita One font by Juan Montoreano, used under the SIL Open Font License 1.1.</p><p>3D object and interface icons: Microsoft Fluent Emoji (<a href="https://github.com/microsoft/fluentui-emoji">https://github.com/microsoft/fluentui-emoji</a>), © Microsoft Corporation, used under the MIT License.</p><p>Picture Puzzle photos: public-domain and CC0 photos found via Openverse (Wikimedia Commons, Flickr and others) and NASA images. Thank you to all the photographers.</p><p>Built with open-source software: React Native, Expo, React Native Skia, Reanimated and Gesture Handler, each under its own open-source license.</p><p>Sound effects were created by Hravinsh for this game.</p></section>
